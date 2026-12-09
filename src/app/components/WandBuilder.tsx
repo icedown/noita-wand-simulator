@@ -1,5 +1,6 @@
 import { WandActionEditor } from './WandActionEditor';
 import { WandStatsEditor } from './WandStatsEditor';
+import { QuickWandButtons } from './QuickWandButtons';
 import styled from 'styled-components';
 import SectionHeader from './SectionHeader';
 import { SaveImageButton } from './generic/SaveImageButton';
@@ -49,6 +50,7 @@ export function WandBuilder(props: Props) {
         }
       />
       <ContentDiv ref={wandRef as any} className={'saveImageRoot'}>
+        <QuickWandButtons />
         <WandStatsEditor />
         <WandActionEditorWrapper
           ref={spellsRef as any}
